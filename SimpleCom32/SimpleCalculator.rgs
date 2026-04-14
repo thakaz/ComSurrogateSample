@@ -1,0 +1,16 @@
+HKCR
+{
+	NoRemove CLSID
+	{
+		ForceRemove {480b42d8-3934-47ff-b20d-5fc280fec649} = s 'SimpleCalculator class'
+		{
+			ForceRemove Programmable
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			TypeLib = s '{9c345adb-1c78-4493-afa5-e6c50810de25}'
+			Version = s '1.0'
+		}
+	}
+}

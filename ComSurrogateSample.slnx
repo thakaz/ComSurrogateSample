@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Configuration Name="Debug" />
+    <Configuration Name="Release" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="SimpleCom32/SimpleCom32.vcxproj">
+    <Platform Solution="*|x64" Project="Win32" />
+  </Project>
+<Project Path="WpfComClient64/WpfComClient64.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>

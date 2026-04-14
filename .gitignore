@@ -1,0 +1,47 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+
+# Build logs and intermediates
+*.tlog
+*.log
+*.ilk
+*.obj
+*.o
+*.pch
+*.res
+*.iobj
+*.ipdb
+
+# Compiled outputs
+*.dll
+*.exe
+*.lib
+*.exp
+*.pdb
+*.tlb
+
+# NuGet
+project.assets.json
+*.nuget.cache
+*.nuget.dgspec.json
+*.nuget.g.props
+*.nuget.g.targets
+
+# Article draft
+article.md
+
+# Proxy/Stub (not needed for IDispatch-based COM)
+SimpleCom32PS/

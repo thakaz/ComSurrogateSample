@@ -1,0 +1,37 @@
+﻿// SimpleCom32.idl : SimpleCom32 の IDL ソース
+//
+
+// このファイルは、タイプ ライブラリ ([!output SAFE_IDL_NAME].tlb) およびマーシャリング コードを
+// タイプ ライブラリ (SimpleCom32.tlb) とマーシャリング コードを生成します。
+
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(f146e9e3-6e8d-44db-87ee-e569f5955640),
+	dual,
+	nonextensible,
+	pointer_default(unique)
+]
+interface ISimpleCalculator : IDispatch
+{
+	[id(1), helpstring("Add two numbers")] HRESULT Add([in] LONG a, [in] LONG b, [out, retval] LONG* result);
+};
+[
+	uuid(9c345adb-1c78-4493-afa5-e6c50810de25),
+	version(1.0),
+]
+library SimpleCom32Lib
+{
+	importlib("stdole2.tlb");
+	[
+		uuid(480b42d8-3934-47ff-b20d-5fc280fec649)
+	]
+	coclass SimpleCalculator
+	{
+		[default] interface ISimpleCalculator;
+	};
+};
+
+import "shobjidl.idl";
